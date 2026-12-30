@@ -14,7 +14,7 @@ Namespace DXGrid_UnboundColumns_CodeBehind
 
         Private Sub grid_CustomUnboundColumnData(ByVal sender As Object, ByVal e As GridColumnDataEventArgs)
             If e.IsGetData Then
-                Dim price As Integer = Convert.ToInt32(e.GetListSourceFieldValue(NameOf(Product.UnitPrice)))
+                Dim price As Decimal = Convert.ToDecimal(e.GetListSourceFieldValue(NameOf(Product.UnitPrice)))
                 Dim quantity As Integer = Convert.ToInt32(e.GetListSourceFieldValue(NameOf(Product.Quantity)))
                 e.Value = price * quantity
             End If
