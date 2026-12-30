@@ -10,7 +10,7 @@ namespace DXGrid_UnboundColumns_CodeBehind {
         }
         void grid_CustomUnboundColumnData(object sender, GridColumnDataEventArgs e) {
             if(e.IsGetData) {
-                int price = Convert.ToInt32(e.GetListSourceFieldValue(nameof(Product.UnitPrice)));
+                decimal price = Convert.ToDecimal(e.GetListSourceFieldValue(nameof(Product.UnitPrice)));
                 int quantity = Convert.ToInt32(e.GetListSourceFieldValue(nameof(Product.Quantity)));
                 e.Value = price * quantity;
             }
